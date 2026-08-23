@@ -1,4 +1,4 @@
-const Button = ({ content }) => {
+const Button = ({ content, state, setState }) => {
     const defaultStyle = {
         border: "none",
         borderRadius: "8px",
@@ -15,7 +15,7 @@ const Button = ({ content }) => {
         defaultStyle.color = "#ff0"
     }
 
-    return <button style={defaultStyle}>{content}</button>
+    return <button onClick={() => {setState(state + content)}} style={defaultStyle}>{content}</button>
 }
 
 export default Button;

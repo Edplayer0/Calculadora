@@ -1,7 +1,11 @@
+import { useState } from "react"
+
 import Screen from "./Screen"
 import Controls from "./Controls"
 
 const Body = () => {
+
+    const [state, setState] = useState("0")
 
     const wrapperStyle = {
         minHeight: "100dvh",
@@ -28,8 +32,13 @@ const Body = () => {
     return(
         <div style={wrapperStyle}>
             <div style={defaultStyle}>
-                <Screen />
-                <Controls />
+                <Screen 
+                    state={state}
+	        />
+                <Controls
+	            state={state}
+	            setState={setState}
+	        />
             </div>
         </div>
     )
