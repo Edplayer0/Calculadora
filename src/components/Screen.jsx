@@ -22,4 +22,4 @@ const Screen = ({ state }) => {
     )
 }
 
-export default Screen;
+export default Screen

@@ -5,7 +5,7 @@ import Controls from "./Controls"
 
 const Body = () => {
 
-    const [state, setState] = useState("0")
+    const [state, setState] = useState("")
 
     const wrapperStyle = {
         minHeight: "100dvh",
@@ -44,4 +44,4 @@ const Body = () => {
     )
 }
 
-export default Body;
+export default Body

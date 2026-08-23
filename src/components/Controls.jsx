@@ -39,4 +39,4 @@ const Controls = ({ state, setState }) => {
     )
 }
 
-export default Controls;
+export default Controls
