@@ -8,14 +8,21 @@ const calcuculate = (state) => {
 
 const handleClick = (content, type, state, setState) => {
     switch (type) {
-        case "equal":
-            setState(calcuculate(state))
-            break
         case "number":
             setState(state + content)
             break
         case "symbol":
-            setState(state + content)
+            switch (content) {
+                case "=":
+                    setState(calcuculate(state))
+                    break
+                case "⌫":
+                    setState(state.slice(0, -1))
+                    break
+                default:
+                    setState(state + content)
+                    break
+            }
             break
         default:
             break
@@ -36,7 +43,7 @@ const Button = ({ content, state, setState }) => {
     // Equal
     if (content === "=") {
         defaultStyle.backgroundColor = "#ff0"
-        type = "equal"
+        type = "symbol"
     // Number
     } else if (typeof content === "number") {
         defaultStyle.backgroundColor = "#fff"
