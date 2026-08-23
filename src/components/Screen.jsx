@@ -1,10 +1,25 @@
 const Screen = ({ state }) => {
-    const defaultStyle = {
+    const screenStyle = {
         backgroundColor: "#ddd",
-        borderRadius: "8px"
+        borderRadius: "8px",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "end",
+        justifyContent: "center",
+        overflow: "hidden"
     }
 
-    return <div style={defaultStyle}>{state}</div>
+    const dataStyle = {
+        margin: "0",
+        fontSize: "32px",
+        marginRight: "10px"
+    }
+
+    return (
+        <div style={screenStyle}>
+            <p style={dataStyle}>{state}</p>
+        </div>
+    )
 }
 
 export default Screen;
