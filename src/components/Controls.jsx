@@ -16,7 +16,7 @@ const Controls = ({ state, setState }) => {
 
     return (
         <div style={defaultStyle}>
-            <Button content="AC" {...stateDict}/>
+            <Button content="C" {...stateDict}/>
             <Button content="⌫" {...stateDict}/>
             <Button content="%" {...stateDict}/>
             <Button content="÷" {...stateDict}/>

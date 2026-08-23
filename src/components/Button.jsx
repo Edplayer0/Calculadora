@@ -19,6 +19,9 @@ const handleClick = (content, type, state, setState) => {
                 case "⌫":
                     setState(state.slice(0, -1))
                     break
+                case "C":
+                    setState("")
+                    break
                 default:
                     setState(state + content)
                     break
